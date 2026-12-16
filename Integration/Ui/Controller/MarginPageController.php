@@ -6,15 +6,15 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Margin\Infrastructure\Controller;
+namespace Foresi\Margin\Integration\Ui\Controller;
 
 use Foresi\Margin\Application\MarginAccess;
 use Foresi\Margin\Application\MarginCell;
 use Foresi\Margin\Application\MarginRanges;
 use Foresi\Margin\Application\MarginTable;
 use Foresi\Margin\Domain\MarginRefused;
-use Foresi\Margin\Infrastructure\Screen\MarginScreen;
-use Foresi\Margin\Infrastructure\Screen\MarginTables;
+use Foresi\Margin\Integration\Ui\Screen\MarginScreen;
+use Foresi\Margin\Integration\Ui\Screen\MarginTables;
 use Foresi\Shared\Application\View\WorkingFilter;
 use Foresi\Shared\Contract\RefusalKind;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;

@@ -6,11 +6,12 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Margin\Infrastructure\Column;
+namespace Foresi\Margin\Integration\Ui\Column;
 
 use Foresi\Margin\Application\MarginRange;
 use Foresi\Margin\Application\View\MarginClientLists;
-use Foresi\Margin\Infrastructure\Screen\MarginScreen;
+use Foresi\Margin\Infrastructure\Column\MarginLine;
+use Foresi\Margin\Integration\Ui\Screen\MarginScreen;
 use Foresi\Shared\Domain\Money;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;

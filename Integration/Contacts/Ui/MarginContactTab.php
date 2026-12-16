@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Margin\Integration\Contacts;
+namespace Foresi\Margin\Integration\Contacts\Ui;
 
 use Foresi\Contacts\Contract\ContactTabs;
 use Foresi\Margin\Application\MarginAccess;

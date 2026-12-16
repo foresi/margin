@@ -14,7 +14,7 @@
 
 {% block dialog_body %}
     <form method="post" id="margin-range-form" action="{{ path('app_margin_range', kept) }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Margin\\Infrastructure\\Controller\\MarginPageController::RANGE_TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Margin\\Integration\\Ui\\Controller\\MarginPageController::RANGE_TOKEN')) }}">
         {% if error %}<twig:Ui:Alert tone="error" data-margin-range-error>{{ error }}</twig:Ui:Alert>{% endif %}
         <twig:Ui:TextInput type="month" name="from" id="margin-range-from" :label="'margin.range.from'|trans" :value="values.from" width="medium" />
         <twig:Ui:TextInput type="month" name="to" id="margin-range-to" :label="'margin.range.to'|trans" :value="values.to" width="medium" />

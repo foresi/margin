@@ -6,18 +6,18 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Margin\Infrastructure\Screen;
+namespace Foresi\Margin\Integration\Ui\Screen;
 
 use Foresi\Margin\Application\MarginTableView;
 use Foresi\Margin\Application\View\MarginClientLists;
-use Foresi\Margin\Infrastructure\Column\MarginClientColumns;
 use Foresi\Margin\Infrastructure\Column\MarginLine;
-use Foresi\Margin\Infrastructure\Controller\MarginPageController;
+use Foresi\Margin\Integration\Ui\Column\MarginClientColumns;
+use Foresi\Margin\Integration\Ui\Controller\MarginPageController;
 use Foresi\Shared\Application\View\ListSlot;
-use Foresi\Shared\Application\View\ListTables;
 use Foresi\Shared\Application\View\RowConditions;
 use Foresi\Shared\Application\View\ViewFilter;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\WorkingState;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Contracts\Translation\TranslatorInterface;
@@ -30,7 +30,6 @@ final readonly class MarginTables
 {
     public function __construct(
         private MarginClientLists $lists,
-        /** @var ListTables<WorkingState> */
         private ListTables $listTable,
         private FilterSheet $filterSheet,
         private MarginScreen $screen,

@@ -6,14 +6,14 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Margin\Integration\Invoicing;
+namespace Foresi\Margin\Integration\Invoicing\Ui;
 
 use Foresi\Invoicing\Contract\InvoicingSlots;
 use Foresi\Margin\Application\RebillLinks;
 use Foresi\Margin\Application\RebillLinkView;
 use Foresi\Margin\Application\RebillPairings;
 use Foresi\Margin\Domain\MarginRefused;
-use Foresi\Margin\Infrastructure\Screen\MarginScreen;
+use Foresi\Margin\Integration\Ui\Screen\MarginScreen;
 use Foresi\Ui\Contract\Slot\SlotItem;
 use Foresi\Ui\Contract\Slot\SlotProvider;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;

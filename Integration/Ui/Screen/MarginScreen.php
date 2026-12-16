@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Margin\Infrastructure\Screen;
+namespace Foresi\Margin\Integration\Ui\Screen;
 
 use Foresi\Margin\Application\CostSources;
 use Foresi\Margin\Application\KnownGap;
@@ -19,9 +19,9 @@ use Foresi\Margin\Application\UnrebilledOccurrence;
 use Foresi\Margin\Application\View\MarginClientLists;
 use Foresi\Margin\Contract\CostDocument;
 use Foresi\Margin\Infrastructure\Column\MarginLine;
-use Foresi\Margin\Infrastructure\Controller\MarginPageController;
+use Foresi\Margin\Integration\Ui\Controller\MarginPageController;
+use Foresi\Shared\Application\Format\MoneyText;
 use Foresi\Shared\Domain\Money;
-use Foresi\Ui\Format\MoneyText;
 use Symfony\Component\Routing\Exception\InvalidParameterException;
 use Symfony\Component\Routing\Exception\RouteNotFoundException;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
@@ -182,7 +182,7 @@ final readonly class MarginScreen
      *     revenue: array{items: list<array<string, mixed>>, total: string},
      *     costs: array{items: list<array<string, mixed>>, total: string},
      *     margin: string,
-     *     unrebilled: list<array{item: string, itemHref: ?string, day: string, templateHref: string}>,
+     *     unrebilled: list<array{item: string, itemHref: ?string, day: string, templateHref: ?string}>,
      *     showRevenue: bool
      * }
      */

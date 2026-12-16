@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Margin\Integration\ReceivedDocuments;
+namespace Foresi\Margin\Integration\ReceivedDocuments\Ui;
 
 use Foresi\Margin\Application\AllocationReads;
 use Foresi\Margin\Application\AllocationWrites;
